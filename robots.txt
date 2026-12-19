@@ -6,6 +6,12 @@ Allow: /
 
 # Do not index server-side scripts or repository source files
 Disallow: /send-enquiry.php
+Disallow: /src/
+Disallow: /pages/
+Disallow: /scripts/
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /vite.config.js
 Disallow: /README.md
 Disallow: /.cpanel.yml
 Disallow: /.git/

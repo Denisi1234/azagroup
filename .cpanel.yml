@@ -4,4 +4,6 @@ deployment:
     # For an addon domain, change this to its document root in cPanel > Domains.
     - export DEPLOYPATH="$HOME/public_html"
     - /bin/mkdir -p "$DEPLOYPATH"
-    - /bin/cp -R dist/. "$DEPLOYPATH/"
+    # Clean stale bundles and removed legacy folders on the live server
+    - /bin/rm -rf "$DEPLOYPATH/bundle" "$DEPLOYPATH/css" "$DEPLOYPATH/js" "$DEPLOYPATH/assets" "$DEPLOYPATH/dist" "$DEPLOYPATH/track_mauzo-logo.png"
+    - /bin/cp -R index.html services.html contact.html bundle send-enquiry.php robots.txt sitemap.xml site.webmanifest favicon.ico favicon-192.png apple-touch-icon.png google469631ee36b158f7.html assert client_logo "$DEPLOYPATH/"
