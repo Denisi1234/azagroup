@@ -1,12 +1,12 @@
 {
-  "name": "Aza Group",
+  "name": "Aza Group Limited",
   "short_name": "Aza Group",
-  "description": "A Tanzanian technology company building digital products and providing software, data, networking, and cybersecurity services.",
+  "description": "Tanzanian technology company building Aza Akaunting, AZA POS, Fastnetstays, and providing custom software, data analytics, networking, and cybersecurity services.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#F1FEF4",
+  "theme_color": "#F1FEF4",
   "lang": "en",
   "dir": "ltr",
   "icons": [

@@ -62,7 +62,11 @@ if ((int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 65536) {
 $kinds = ['quote' => 'Quote request', 'general' => 'General enquiry'];
 $services = [
     'Aza Akaunting',
+    'AZA POS',
     'Fastnetstays',
+    'Aza School',
+    'Aza Pay',
+    'Aza Hosting',
     'Custom Software Development',
     'Data Science & Analytics',
     'Networking & Structured Cabling',

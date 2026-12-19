@@ -1,14 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://azagroup.co.tz/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://azagroup.co.tz/assert/banner/aza_banner_akaunting.jpg</image:loc>
+      <image:title>Aza Akaunting financial software for Tanzania</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://azagroup.co.tz/assert/banner/Data_Analytics_vs_Data_Science1900x930.jpg</image:loc>
+      <image:title>Custom software and data analytics by Aza Group</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://azagroup.co.tz/assert/banner/networkin%20and%20cabling.png</image:loc>
+      <image:title>Enterprise networking and structured cabling in Tanzania</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://azagroup.co.tz/services.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://azagroup.co.tz/assert/banner/banner3.webp</image:loc>
+      <image:title>Aza Group enterprise software and IT infrastructure services</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://azagroup.co.tz/contact.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
