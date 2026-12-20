@@ -67,10 +67,11 @@ $services = [
     'Aza School',
     'Aza Pay',
     'Aza Hosting',
-    'Custom Software Development',
-    'Data Science & Analytics',
-    'Networking & Structured Cabling',
-    'Cybersecurity',
+    'Cybersecurity & IT Support',
+    'IT Equipment Supply',
+    'Website Development',
+    'School & Institutional Management Systems',
+    'Network Infrastructure & Installation',
     'Other / Not sure yet',
 ];
 

@@ -21,7 +21,7 @@ export function Footer({ activePage = 'home' }) {
               <div className="c-footer__sublabel">By Organization</div>
               <ul className="c-footer__list">
                 <li><a href={`${homePrefix}#segments`} className="c-footer__link">Growing Businesses</a></li>
-                <li><a href={`${homePrefix}#segments`} className="c-footer__link">Public Institutions</a></li>
+                <li><a href={`${homePrefix}#segments`} className="c-footer__link">Schools &amp; Institutions</a></li>
                 <li><a href={`${homePrefix}#segments`} className="c-footer__link">Hospitality &amp; Travel</a></li>
               </ul>
             </div>
@@ -69,10 +69,11 @@ export function Footer({ activePage = 'home' }) {
             <div className="c-footer__group">
               <h4 className="c-footer__header">Services</h4>
               <ul className="c-footer__list">
-                <li><a href="services.html#software" className="c-footer__link">Custom Software</a></li>
-                <li><a href="services.html#analytics" className="c-footer__link">Data Science &amp; Analytics</a></li>
-                <li><a href="services.html#networking" className="c-footer__link">Networking &amp; Cabling</a></li>
-                <li><a href="services.html#cybersecurity" className="c-footer__link">Cybersecurity Solutions</a></li>
+                <li><a href="services.html#cybersecurity" className="c-footer__link">Cybersecurity &amp; IT Support</a></li>
+                <li><a href="services.html#equipment" className="c-footer__link">IT Equipment Supply</a></li>
+                <li><a href="services.html#websites" className="c-footer__link">Website Development</a></li>
+                <li><a href="services.html#school-systems" className="c-footer__link">School &amp; Institutional Systems</a></li>
+                <li><a href="services.html#networking" className="c-footer__link">Network Infrastructure</a></li>
               </ul>
             </div>
           </div>

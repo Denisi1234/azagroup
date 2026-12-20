@@ -2,7 +2,7 @@ import React from 'react';
 import {
   AKAUNTING_FEATURES_LEFT,
   AKAUNTING_FEATURES_RIGHT,
-  ENGINEERING_BENEFITS
+  CORE_SERVICES_HIGHLIGHTS
 } from '../data/azaData';
 import { CheckItem, CircleArrowLink, Reveal } from './PaystackPrimitives';
 import { Tilt3DCard } from './Tilt3DCard';
@@ -101,17 +101,17 @@ export function FeaturesSection() {
 
             <div className="c-feature__text">
               <Reveal className="c-feature__entry">
-                <h3>Custom software &amp; live analytics</h3>
+                <h3>Websites, school systems &amp; IT supply</h3>
                 <p>
-                  Web portals, mobile apps, and real-time dashboards built around your operations.
+                  Professional websites, institutional portals, school management systems, and genuine IT equipment for offices and campuses.
                 </p>
                 <ul className="u-list-single">
-                  {ENGINEERING_BENEFITS.map((item, idx) => (
+                  {CORE_SERVICES_HIGHLIGHTS.map((item, idx) => (
                     <CheckItem key={item} text={item} delay={idx * 0.07} />
                   ))}
                 </ul>
                 <CircleArrowLink href="services.html">
-                  Explore Software &amp; Analytics Services
+                  Explore All Services
                 </CircleArrowLink>
               </Reveal>
             </div>
@@ -135,19 +135,19 @@ export function FeaturesSection() {
 
             <div className="c-feature__text">
               <Reveal className="c-feature__entry">
-                <h3>Resilient networking &amp; security</h3>
+                <h3>Network infrastructure &amp; installation</h3>
                 <p>
-                  Certified fiber cabling, office Wi-Fi, and firewall hardening built for reliability.
+                  Network planning, LAN/Wi-Fi installation, server configuration, and ongoing maintenance.
                 </p>
               </Reveal>
 
               <Reveal className="c-feature__entry" delay={0.12}>
-                <h3>Security audits &amp; automated backup</h3>
+                <h3>Cybersecurity &amp; IT support</h3>
                 <p>
-                  Vulnerability checks, endpoint protection, and recovery protocols that safeguard business records.
+                  Computer security, preventive IT maintenance, technical support, and consultancy.
                 </p>
                 <CircleArrowLink href="services.html#networking">
-                  Explore Networking &amp; Cybersecurity
+                  Explore Networks &amp; IT Support
                 </CircleArrowLink>
               </Reveal>
             </div>

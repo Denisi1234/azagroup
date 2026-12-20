@@ -59,14 +59,18 @@ const TOUR_TABS = [
   },
   {
     id: 'services',
-    label: 'Enterprise IT',
-    title: 'Custom software, analytics & infrastructure',
+    label: 'Core Services',
+    title: 'Websites, school systems, IT gear & networks',
     description:
-      'End-to-end engineering for corporate offices and institutions: custom web/mobile apps, BI dashboards, cabling, and security.',
-    points: ['Custom apps & payment integrations', 'Structured fiber & copper cabling', 'Cybersecurity audits & backups'],
+      'Complete technology services for companies and institutions: cybersecurity & IT support, IT equipment supply, websites, school systems, and LAN/Wi-Fi infrastructure.',
+    points: [
+      'Cybersecurity, IT maintenance & support',
+      'IT equipment, laptops, printers & servers',
+      'Websites, school systems & network installation'
+    ],
     image: 'assert/banner/banner3.webp',
     href: 'services.html',
-    cta: 'Explore Enterprise Services',
+    cta: 'Explore All Services',
     external: false
   }
 ];
@@ -155,7 +159,7 @@ export function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.32, ease: PAYSTACK_EASE }}
           >
-            Aza Group builds accounting, software, and IT infrastructure for businesses across Tanzania.
+            Aza Group delivers software platforms, websites, school systems, IT equipment, networks, and cybersecurity across Tanzania.
           </motion.p>
 
           <motion.div

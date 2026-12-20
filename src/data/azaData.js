@@ -45,11 +45,11 @@ export const AKAUNTING_FEATURES_RIGHT = [
   'Cloud Access'
 ];
 
-export const ENGINEERING_BENEFITS = [
-  'Custom web portals, mobile apps, and internal business tools',
-  'Local payment gateway and ERP system integrations',
-  'Automated management dashboards and real-time analytics',
-  'Clean inventory, sales, and operational reporting'
+export const CORE_SERVICES_HIGHLIGHTS = [
+  'Website development, institutional portals & custom web apps',
+  'School systems: admissions, fees, attendance, exams & results',
+  'IT equipment supply: laptops, desktops, servers & printers',
+  'Cybersecurity, technical consultancy & ongoing IT support'
 ];
 
 export const SEGMENT_CARDS = [
@@ -57,25 +57,25 @@ export const SEGMENT_CARDS = [
     id: 'businesses',
     title: 'Aza Group for Growing Businesses',
     description:
-      'Manage daily shop sales offline with AZA POS, streamline VAT and bookkeeping in Aza Akaunting, and track every shilling.',
+      'Run daily shop sales with AZA POS, manage bookkeeping in Aza Akaunting, and source dependable IT hardware.',
     href: 'https://www.azakaunting.com',
     cta: 'Explore Aza Akaunting',
     external: true
   },
   {
     id: 'institutions',
-    title: 'Aza Group for Public Institutions',
+    title: 'Aza Group for Schools & Institutions',
     description:
-      'Deploy resilient structured cabling, enterprise Wi-Fi, cybersecurity hardening, and scalable internal platforms.',
-    href: 'services.html',
-    cta: 'View Enterprise Services',
+      'Deploy integrated school management systems, institutional portals, LAN/Wi-Fi networks, and server rooms.',
+    href: 'services.html#school-systems',
+    cta: 'Explore Institutional Systems',
     external: false
   },
   {
     id: 'hospitality',
     title: 'Aza Group for Hospitality & Commerce',
     description:
-      'Connect travelers with verified stays across East Africa on Fastnetstays, backed by our expanding software ecosystem.',
+      'Connect travelers with verified stays across East Africa on Fastnetstays, backed by reliable websites and IT support.',
     href: 'https://www.fastnetstays.com',
     cta: 'Visit Fastnetstays',
     external: true
@@ -126,7 +126,7 @@ export const UPCOMING_PLATFORMS = [
     id: 'azaschool',
     title: 'Aza School',
     quote:
-      'School management platform for student records, academics, attendance, and fee workflows for schools and colleges.',
+      'Integrated system for student admissions, registration, fees, attendance, examinations, results, and staff administration.',
     metaTitle: 'Education Platform',
     metaSub: 'Coming soon',
     href: 'contact.html?service=Aza%20School',
@@ -156,75 +156,78 @@ export const UPCOMING_PLATFORMS = [
 
 export const SERVICES_LIST = [
   {
-    id: 'software',
-    badge: 'ENGINEERING',
-    title: 'Custom Software Development',
-    summary:
-      'Web portals, mobile apps, and internal operational systems tailored to how your organization works.',
+    id: 'cybersecurity',
+    title: 'Cybersecurity & IT Support',
     description:
-      'We design and build reliable business software from scratch—integrating local payment gateways, automating manual approvals, and unifying legacy workflows.',
+      'Computer security, IT maintenance, responsive technical support, and strategic consultancy to keep your organization protected and productive.',
     bullets: [
-      'Enterprise web portals & internal dashboards',
-      'Mobile applications (Android & cross-platform)',
-      'API integrations & payment gateway orchestration',
-      'Long-term maintenance and SLA support'
+      'Computer & endpoint security hardening',
+      'Scheduled preventive IT maintenance',
+      'Dedicated technical support & troubleshooting',
+      'Practical IT consultancy & backup audits'
     ],
-    image: 'assert/banner/banner3.webp',
-    imageAlt: 'Software engineering and technology architecture',
-    queryParam: 'Custom Software Development'
+    image: 'assert/banner/aza_banner.jpg',
+    imageAlt: 'Cybersecurity defense and IT support',
+    queryParam: 'Cybersecurity & IT Support'
   },
   {
-    id: 'analytics',
-    badge: 'INTELLIGENCE',
-    title: 'Data Science & Analytics',
-    summary:
-      'Turn scattered spreadsheets and transactional records into accurate executive dashboards.',
+    id: 'equipment',
+    title: 'IT Equipment Supply',
     description:
-      'Clear reports, automated KPI pipelines, and data cleaning that give leadership an accurate view of sales, inventory, and operations in real time.',
+      'Dependable procurement and supply of computers, laptops, printers, servers, networking gear, and IT accessories for offices and schools.',
     bullets: [
-      'Automated executive & finance dashboards',
-      'Data cleaning, warehousing & ETL pipelines',
-      'Sales, inventory & demand forecasting',
-      'Custom operational reporting exports'
+      'Business computers, laptops & workstations',
+      'Enterprise servers, racks & UPS systems',
+      'Printers, scanners & genuine accessories',
+      'Switches, routers & access points'
     ],
     image: 'assert/banner/Data_Analytics_vs_Data_Science1900x930.jpg',
-    imageAlt: 'Data analytics and visualization',
-    queryParam: 'Data Science & Analytics'
+    imageAlt: 'IT equipment and enterprise hardware supply',
+    queryParam: 'IT Equipment Supply'
+  },
+  {
+    id: 'websites',
+    title: 'Website Development',
+    description:
+      'Professional corporate websites, institutional portals, and customized web applications built for speed, clarity, and mobile usability.',
+    bullets: [
+      'Professional corporate & organizational websites',
+      'Institutional portals & self-service dashboards',
+      'Customized web applications & workflows',
+      'Domain, hosting setup & ongoing maintenance'
+    ],
+    image: 'assert/banner/banner3.webp',
+    imageAlt: 'Website development and institutional web portals',
+    queryParam: 'Website Development'
+  },
+  {
+    id: 'school-systems',
+    title: 'School & Institutional Management Systems',
+    description:
+      'Integrated management systems covering student admissions, registration, fees, attendance, examinations, results, staff management, and administration.',
+    bullets: [
+      'Student admissions & online/office registration',
+      'School fees tracking, invoicing & payment records',
+      'Attendance, examinations & automated results',
+      'Staff management & institutional administration'
+    ],
+    image: 'assert/banner/aza_banner_akaunting.jpg',
+    imageAlt: 'School and institutional management systems',
+    queryParam: 'School & Institutional Management Systems'
   },
   {
     id: 'networking',
-    badge: 'INFRASTRUCTURE',
-    title: 'Networking & Structured Cabling',
-    summary:
-      'Certified fiber and copper installations, server rooms, and enterprise Wi-Fi built to stay online.',
+    title: 'Network Infrastructure & Installation',
     description:
-      'Clean, well-documented physical network infrastructure for corporate offices, campuses, institutions, and commercial buildings across Tanzania.',
+      'Complete network planning, LAN and Wi-Fi installation, server configuration, network security, and ongoing infrastructure maintenance.',
     bullets: [
-      'Structured Cat6/Cat6A & fiber optic cabling',
-      'Server rack design, patching & labeling',
-      'Managed enterprise Wi-Fi & VLAN segmentation',
-      'Firewall deployment & multi-ISP failover'
+      'Network planning & structured fiber/copper cabling',
+      'Office LAN & high-density Wi-Fi installation',
+      'Server configuration & firewall deployment',
+      'Network security & ongoing maintenance'
     ],
     image: 'assert/banner/networkin%20and%20cabling.png',
-    imageAlt: 'Structured cabling and enterprise networking',
-    queryParam: 'Networking & Structured Cabling'
-  },
-  {
-    id: 'cybersecurity',
-    badge: 'SECURITY',
-    title: 'Cybersecurity Solutions',
-    summary:
-      'Protect critical business systems, financial records, and office networks from modern threats.',
-    description:
-      'Practical vulnerability assessments, network hardening, endpoint protection, and resilient backup recovery protocols tailored for Tanzanian organizations.',
-    bullets: [
-      'Vulnerability assessments & security audits',
-      'Firewall rules & network access hardening',
-      'Endpoint security & staff security hygiene',
-      'Automated encrypted backups & disaster recovery'
-    ],
-    image: 'assert/banner/aza_banner.jpg',
-    imageAlt: 'Cybersecurity defense and system protection',
-    queryParam: 'Cybersecurity'
+    imageAlt: 'Network infrastructure, LAN/Wi-Fi, and server installation',
+    queryParam: 'Network Infrastructure & Installation'
   }
 ];

@@ -156,7 +156,7 @@ export function Navbar({ activePage = 'home', defaultNavTheme = 'green' }) {
                         <div className="c-dropdown__group-title">Your Organization</div>
                         <div className="c-dropdown__sublist">
                           <a href={`${homePrefix}#segments`} className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Growing Businesses</a>
-                          <a href={`${homePrefix}#segments`} className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Public Institutions</a>
+                          <a href={`${homePrefix}#segments`} className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Schools &amp; Institutions</a>
                           <a href={`${homePrefix}#segments`} className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Hospitality &amp; Travel</a>
                         </div>
                       </div>
@@ -281,10 +281,11 @@ export function Navbar({ activePage = 'home', defaultNavTheme = 'green' }) {
                       <div>
                         <div className="c-dropdown__group-title">Services</div>
                         <div className="c-dropdown__sublist">
-                          <a href="services.html#software" className="c-dropdown__sublink">Custom Software</a>
-                          <a href="services.html#analytics" className="c-dropdown__sublink">Data Analytics</a>
-                          <a href="services.html#networking" className="c-dropdown__sublink">Networking</a>
-                          <a href="services.html#cybersecurity" className="c-dropdown__sublink">Cybersecurity</a>
+                          <a href="services.html#cybersecurity" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Cybersecurity &amp; IT Support</a>
+                          <a href="services.html#equipment" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>IT Equipment Supply</a>
+                          <a href="services.html#websites" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Website Development</a>
+                          <a href="services.html#school-systems" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>School Systems</a>
+                          <a href="services.html#networking" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Network Infrastructure</a>
                         </div>
                       </div>
                     </div>
@@ -315,10 +316,11 @@ export function Navbar({ activePage = 'home', defaultNavTheme = 'green' }) {
               {openMenu === 'solutions' && (
                 <motion.div className="c-dropdown c-dropdown--sm" {...NAV_DROPDOWN_MOTION}>
                   <div className="c-dropdown__sublist">
-                    <a href="services.html#software" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Custom Software</a>
-                    <a href="services.html#analytics" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Data Science &amp; Analytics</a>
-                    <a href="services.html#networking" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Networking &amp; Cabling</a>
-                    <a href="services.html#cybersecurity" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Cybersecurity</a>
+                    <a href="services.html#cybersecurity" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Cybersecurity &amp; IT Support</a>
+                    <a href="services.html#equipment" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>IT Equipment Supply</a>
+                    <a href="services.html#websites" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Website Development</a>
+                    <a href="services.html#school-systems" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>School &amp; Institutional Systems</a>
+                    <a href="services.html#networking" className="c-dropdown__sublink" onClick={() => setOpenMenu(null)}>Network Infrastructure</a>
                   </div>
                 </motion.div>
               )}

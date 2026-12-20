@@ -13,18 +13,20 @@ const SERVICE_OPTIONS = [
   'Aza School',
   'Aza Pay',
   'Aza Hosting',
-  'Custom Software Development',
-  'Data Science & Analytics',
-  'Networking & Structured Cabling',
-  'Cybersecurity',
+  'Cybersecurity & IT Support',
+  'IT Equipment Supply',
+  'Website Development',
+  'School & Institutional Management Systems',
+  'Network Infrastructure & Installation',
   'Other / Not sure yet'
 ];
 
 const QUERY_MAP = {
-  software: 'Custom Software Development',
-  analytics: 'Data Science & Analytics',
-  networking: 'Networking & Structured Cabling',
-  cybersecurity: 'Cybersecurity'
+  cybersecurity: 'Cybersecurity & IT Support',
+  equipment: 'IT Equipment Supply',
+  websites: 'Website Development',
+  'school-systems': 'School & Institutional Management Systems',
+  networking: 'Network Infrastructure & Installation'
 };
 
 export function ContactPage() {
